@@ -70,7 +70,7 @@ Data was filtered to include cargo vessels only. Geospatial processing was perfo
 
 A custom polygon was created around the Port of Aarhus to identify vessel activity within the port area.
 
-![EMBEDDEDIMAGE](placeholder-12)
+![Alt text](images/polygon_boundary.png)
 
 The polygon extends approximately 3 km offshore and serves as the spatial boundary for detecting arrivals and departures. 
 
@@ -154,7 +154,7 @@ Training features:
 
 ## Decision Tree Example
 
-![EMBEDDEDIMAGE](placeholder-14)
+![Alt text](images/decision_tree_model.png)
 
 The decision tree illustrates how vessel dimensions and environmental conditions contribute to dwell-time classification.
 ---
@@ -176,7 +176,7 @@ Only a minor increase in vessel visits was observed.
 
 ### Dwell-Time Distribution
 
-![EMBEDDEDIMAGE](placeholder-15)
+![Alt text](images/dwell_time_histogram.png)
 
 Most vessel visits fall into the short-duration category, while medium and long visits occur less frequently.
 
@@ -184,7 +184,7 @@ Most vessel visits fall into the short-duration category, while medium and long 
 
 ### Dwell-Time Comparison
 
-![EMBEDDEDIMAGE](placeholder-16)
+![Alt text](images/dwell_time_distribution.png)
 
 Key findings:
 
@@ -198,7 +198,7 @@ Contrary to expectations, no decrease in dwell time was observed despite technol
 
 ### Monthly Dwell-Time Trends
 
-![EMBEDDEDIMAGE](placeholder-17)
+![Alt text](images/average_dwell_time_by_month.png)
 
 Monthly analysis showed consistently higher dwell times in 2018 compared with 2010. 
 
@@ -218,7 +218,7 @@ KNN achieved the highest classification accuracy among the evaluated models.
 
 ### Classification Results
 
-![EMBEDDEDIMAGE](placeholder-18)
+![Alt text](images/class_prediction_error.png)
 
 The models performed well for short-duration visits but struggled with long-duration visits because of class imbalance within the dataset. 
 
